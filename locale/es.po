@@ -56,7 +56,7 @@ msgstr "Estado"
 
 msgctxt "field:getmail.server,timeout:"
 msgid "Time Out"
-msgstr "Time Out"
+msgstr "Tiempo de espera"
 
 msgctxt "field:getmail.server,type:"
 msgid "Server Type"
@@ -96,31 +96,33 @@ msgstr "Servidores"
 
 msgctxt "model:ir.message,text:check_folder"
 msgid "Don't available folder in Email Server."
-msgstr ""
+msgstr "No hay ninguna carpeta disponible en el servidor de correo."
 
 msgctxt "model:ir.message,text:check_model"
 msgid "Method \"getmail\" not available in model \"%(model)s\" of server \"%(server)s\"."
 msgstr ""
+"Método \"getmail\" no disponible en el modelo \"%(model)s\" del servidor "
+"\"%(server)s\"."
 
 msgctxt "model:ir.message,text:imap_error"
 msgid "Error IMAP Server:\\n%(error)s"
-msgstr ""
+msgstr "Error del servidor IMAP:\\n%(error)s"
 
 msgctxt "model:ir.message,text:imap_successful"
 msgid "IMAP Test Connection was successful"
-msgstr ""
+msgstr "La prueba de conexión IMAP se ha completado correctamente."
 
 msgctxt "model:ir.message,text:pop_error"
 msgid "Error POP3 Server: %(error)s"
-msgstr ""
+msgstr "Error del servidor POP3: %(error)s"
 
 msgctxt "model:ir.message,text:pop_successful"
 msgid "POP3 Test Connection was successful"
-msgstr ""
+msgstr "La prueba de conexión POP3 se ha completado correctamente."
 
 msgctxt "model:ir.message,text:unimplemented_protocol"
 msgid "This protocol is not implemented yet."
-msgstr ""
+msgstr "Este protocolo aún no está implementado."
 
 msgctxt "model:ir.model.button,string:done_button"
 msgid "Confirm"
@@ -132,7 +134,7 @@ msgstr "Borrador"
 
 msgctxt "model:ir.model.button,string:get_server_emails_button"
 msgid "Get Emails"
-msgstr ""
+msgstr "Obtener los correos"
 
 msgctxt "model:ir.model.button,string:get_server_test_button"
 msgid "Test"
@@ -164,7 +166,7 @@ msgstr "Servidor IMAP"
 
 msgctxt "selection:ir.cron,method:"
 msgid "Get Mail Servers"
-msgstr ""
+msgstr "Obtener servidores de correo"
 
 msgctxt "view:getmail.server:"
 msgid "General"
@@ -185,3 +187,7 @@ msgstr "Parámetros"
 msgctxt "view:getmail.server:"
 msgid "Server Information"
 msgstr "Información servidor"
+
+msgctxt "model:getmail.server,string:"
+msgid "Getmail Server"
+msgstr "Servidor Getmail"
